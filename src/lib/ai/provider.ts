@@ -53,7 +53,7 @@ export class OpenAIProvider implements AIProvider {
             {
               role: "system",
               content:
-                "You are WorkPilot, an autonomous AI work operations agent for software engineering teams.",
+                "You are WorkPilot, an AI work assistant for software developers.",
             },
             { role: "user", content: prompt },
           ],

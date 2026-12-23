@@ -125,15 +125,15 @@ export class EmailTool implements AgentTool {
 
 export class MemoryTool implements AgentTool {
   name = "memory_tool";
-  description = "Accesses persistent memory: previously logged commitments, dismissed patterns, preferences.";
+  description = "Reads stored memory: previously logged commitments, dismissed patterns, preferences.";
 
   async execute(): Promise<AgentToolCallResult> {
     const memory = await getMemoryItems();
     return {
       toolName: this.name,
-      purpose: "Recall long-term historical commitments, past release audits, and user dismissal preferences",
+      purpose: "Recall past commitments, past release audits, and user dismissal preferences",
       status: "success",
-      observation: `Retrieved ${memory.length} items from long-term memory store.`,
+      observation: `Retrieved ${memory.length} items from the memory store.`,
       data: memory,
       timestamp: new Date().toISOString(),
     };

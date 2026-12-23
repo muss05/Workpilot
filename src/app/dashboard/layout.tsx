@@ -24,7 +24,7 @@ export default function DashboardLayout({
       <footer className="border-t border-white/[0.06] bg-slate-950/40 py-6 text-center text-xs text-slate-500">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p>
-            WorkPilot — Autonomous AI Work Operations Agent · Built for modern engineering teams
+            WorkPilot · AI Work Assistant for Developers
           </p>
           <p className="font-mono text-[11px] text-slate-400">
             DEMO WORKSPACE · Zero External API Keys Required

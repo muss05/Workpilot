@@ -79,7 +79,7 @@ export function ActionCard({ action, onReview }: ActionCardProps) {
           {isApproved && (
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
               <CheckCircle2 className="w-3 h-3" />
-              <span>Approved & Executed</span>
+              <span>Approved</span>
             </span>
           )}
           {isRejected && (

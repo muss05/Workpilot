@@ -29,7 +29,7 @@ export async function POST(request: Request) {
       }
       return NextResponse.json({
         success: true,
-        message: "Action approved and dispatched to destination.",
+        message: "Action approved and recorded. Nothing was sent.",
         action: result.action,
       });
     } else {

@@ -84,7 +84,7 @@ export async function POST(request: Request) {
 
       await logActivity({
         title: "Live GitHub Integration Connected",
-        description: `Authenticated with GitHub as @${verifyRes.user?.login}. Real-time pull requests and branch signals activated.`,
+        description: `Authenticated with GitHub as @${verifyRes.user?.login}. Live pull requests are on.`,
         category: "github",
         status: "success",
         toolUsed: "github_client",
@@ -124,7 +124,7 @@ export async function POST(request: Request) {
 
       await logActivity({
         title: "Live Atlassian Jira Connected",
-        description: `Authenticated with Jira Cloud (${jiraClient.cleanDomain(jiraDomain)}) as ${verifyRes.user?.displayName}. Real-time sprint tickets activated.`,
+        description: `Authenticated with Jira Cloud (${jiraClient.cleanDomain(jiraDomain)}) as ${verifyRes.user?.displayName}. Live sprint tickets are on.`,
         category: "jira",
         status: "success",
         toolUsed: "jira_client",

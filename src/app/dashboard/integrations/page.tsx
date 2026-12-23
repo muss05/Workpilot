@@ -179,7 +179,7 @@ export default function IntegrationsPage() {
             </h1>
           </div>
           <p className="text-sm text-slate-400 mt-1">
-            Connect live GitHub and Atlassian Jira credentials to stream real-time engineering data into WorkPilot.
+            Connect GitHub and Jira to show your own data in WorkPilot.
           </p>
         </div>
 

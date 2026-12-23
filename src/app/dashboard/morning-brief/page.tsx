@@ -69,7 +69,7 @@ export default function MorningBriefPage() {
             </h1>
           </div>
           <p className="text-sm text-slate-400 mt-1">
-            Autonomous daily brief correlating Jira sprint tickets, GitHub PRs, time logs, and Calendar.
+            Your day in one place: Jira tickets, GitHub PRs, time logs and calendar.
           </p>
         </div>
 

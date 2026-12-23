@@ -103,7 +103,7 @@ export default function SettingsPage() {
             }`}
           >
             <div className="flex items-center justify-between">
-              <span className="text-xs font-bold text-white">OpenAI (GPT-4o)</span>
+              <span className="text-xs font-bold text-white">OpenAI (GPT-4o mini)</span>
               {selectedProvider === "openai" && <CheckCircle2 className="w-4 h-4 text-blue-400" />}
             </div>
             <p className="text-[11px] text-slate-400 mt-1">Set OPENAI_API_KEY</p>
@@ -137,23 +137,23 @@ export default function SettingsPage() {
           <div className="flex items-center gap-2.5">
             <Clock className="w-4 h-4 text-amber-400" />
             <h2 className="text-sm font-bold text-white uppercase tracking-wider">
-              Autonomous Scheduled Agent (Vercel Cron)
+              Scheduled Morning Run (Vercel Cron)
             </h2>
           </div>
           <span className="text-[11px] font-mono text-amber-300 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20">
-            08:30 AM Mon-Fri
+            08:30 UTC Mon-Fri
           </span>
         </div>
 
         <p className="text-xs text-slate-300 leading-relaxed">
-          The autonomous agent loop is configured to run each weekday morning via Vercel Crons (<code className="font-mono text-blue-300">vercel.json</code>). It observes overnight pull request changes, runs commitment detection, and stages action approvals before team standup.
+          The morning brief workflow is set to run each weekday through Vercel Cron (<code className="font-mono text-blue-300">vercel.json</code>). It runs the same fixed plan as the manual run and adds the results to the activity timeline.
         </p>
 
         <div className="p-3.5 rounded-xl bg-slate-950/80 border border-white/[0.06] text-xs font-mono text-slate-300 space-y-1">
           <div className="text-slate-500">Cron Target Endpoint:</div>
           <div className="text-blue-300">GET /api/cron/morning-brief</div>
           <div className="text-slate-500 pt-1">Schedule Expression:</div>
-          <div className="text-emerald-400">30 8 * * 1-5 (At 08:30 on every day-of-week from Monday through Friday)</div>
+          <div className="text-emerald-400">30 8 * * 1-5 (08:30 UTC, Monday to Friday)</div>
         </div>
       </div>
 

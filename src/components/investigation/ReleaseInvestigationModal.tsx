@@ -109,7 +109,7 @@ function ReleaseInvestigationModalDialog({
               <>
                 <Loader2 className="w-3.5 h-3.5 animate-spin text-blue-400" />
                 <span className="text-blue-300 font-medium">
-                  Autonomous agent investigating tool outputs... ({Math.min(activeStepIndex, steps.length)}/{steps.length})
+                  Checking the results of each step... ({Math.min(activeStepIndex, steps.length)}/{steps.length})
                 </span>
               </>
             ) : (

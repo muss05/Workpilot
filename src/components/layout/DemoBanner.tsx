@@ -66,7 +66,7 @@ export function DemoBanner({ onReset }: DemoBannerProps) {
                 LIVE WORKSPACE
               </span>
               <p className="text-slate-200">
-                Connected to real-time streams:{" "}
+                Connected to live data:{" "}
                 {liveStatus?.github.connected && (
                   <span className="text-white font-semibold mr-2">
                     GitHub (@{liveStatus.github.username || "connected"})

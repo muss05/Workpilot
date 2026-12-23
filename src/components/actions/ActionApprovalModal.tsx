@@ -143,7 +143,7 @@ function ActionApprovalModalDialog({
           <div className="space-y-2">
             <div className="flex items-center justify-between">
               <label className="text-xs font-semibold text-slate-200 uppercase tracking-wider flex items-center gap-1.5">
-                <span>Agent Prepared Draft Payload</span>
+                <span>Prepared Draft</span>
               </label>
               {!isEditing ? (
                 <button
@@ -245,7 +245,7 @@ function ActionApprovalModalDialog({
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-lg shadow-emerald-600/20 transition-all hover:scale-[1.02] cursor-pointer disabled:opacity-50"
             >
               <CheckCircle2 className="w-4 h-4" />
-              <span>{isSubmitting ? "Dispatching..." : "Approve & Dispatch"}</span>
+              <span>{isSubmitting ? "Saving..." : "Approve"}</span>
             </button>
           </div>
         </div>

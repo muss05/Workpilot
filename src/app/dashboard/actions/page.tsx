@@ -55,8 +55,8 @@ export default function ActionCenterPage() {
       if (res.ok) {
         setNotification(
           decision === "approve"
-            ? "Action approved and dispatched to target destination!"
-            : "Action rejected by human operator."
+            ? "Approved. Your decision is recorded; nothing is sent in this demo."
+            : "Rejected. Your decision is recorded."
         );
         setTimeout(() => setNotification(null), 3000);
         fetchActions();
@@ -92,7 +92,7 @@ export default function ActionCenterPage() {
         body: JSON.stringify({ id: act.id, decision: "approve" }),
       });
     }
-    setNotification(`Approved and dispatched ${pending.length} actions.`);
+    setNotification(`Approved ${pending.length} actions. Nothing is sent in this demo.`);
     setTimeout(() => setNotification(null), 3000);
     fetchActions();
   };
@@ -120,7 +120,7 @@ export default function ActionCenterPage() {
             </h1>
           </div>
           <p className="text-sm text-slate-400 mt-1">
-            WorkPilot prepares drafts and execution plans. Consequential actions require explicit human sign-off.
+            WorkPilot prepares drafts for you to edit, approve or reject.
           </p>
         </div>
 
@@ -148,7 +148,7 @@ export default function ActionCenterPage() {
         <div className="flex items-center gap-2.5">
           <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
           <span>
-            Strict Human-in-the-Loop: The AI agent has zero permissions to autonomously merge pull requests, broadcast Slack messages, or alter Jira tickets without human confirmation.
+            You stay in control: WorkPilot cannot merge pull requests or send Slack messages. Approving here records your decision only.
           </span>
         </div>
       </div>
@@ -179,7 +179,7 @@ export default function ActionCenterPage() {
           }`}
         >
           <CheckCircle2 className="w-3.5 h-3.5" />
-          <span>Approved & Executed</span>
+          <span>Approved</span>
           <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
             {approvedCount}
           </span>

@@ -319,7 +319,7 @@ function initializeDefaultState(): WorkPilotState {
       timestamp: new Date(now.getTime() - 15 * 60 * 1000).toISOString(),
       timeFormatted: timeStr(15),
       title: "WorkPilot started morning analysis cycle",
-      description: "Scheduled autonomous work stream observation initiated.",
+      description: "Scheduled morning run started.",
       category: "agent",
       status: "info",
       toolUsed: "agent_orchestrator",
@@ -511,13 +511,13 @@ export async function approveAction(
   action.status = "approved";
   action.reviewedAt = new Date().toISOString();
 
-  // Log execution activity
+  // Log the decision
   state.activity.unshift({
     id: `act-${Date.now()}`,
     timestamp: new Date().toISOString(),
     timeFormatted: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
     title: `Human Approved: ${action.title}`,
-    description: `Action authorized for execution target '${action.targetDestination}'. ${reviewerNotes ? `Notes: ${reviewerNotes}` : ""}`,
+    description: `Decision recorded for '${action.targetDestination}'. Nothing was sent. ${reviewerNotes ? `Notes: ${reviewerNotes}` : ""}`,
     category: "approval",
     status: "success",
     toolUsed: "action_tool",
@@ -528,9 +528,9 @@ export async function approveAction(
     id: `mem-${Date.now()}`,
     category: "completed_action",
     title: action.title,
-    detail: `Approved and dispatched to ${action.targetDestination} at ${new Date().toLocaleTimeString()}.`,
+    detail: `Approved for ${action.targetDestination} at ${new Date().toLocaleTimeString()}. Not sent.`,
     recordedAt: "Just now",
-    status: "executed",
+    status: "approved",
   });
 
   return { success: true, action };

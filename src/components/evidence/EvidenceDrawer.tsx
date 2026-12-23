@@ -147,7 +147,7 @@ export function EvidenceDrawer({
                 <span>Human-In-The-Loop Enforced</span>
               </div>
               <p className="text-[11px] text-amber-200/90 leading-relaxed">
-                WorkPilot will never autonomously send messages or commit Jira changes without your explicit authorization in the Action Center.
+                WorkPilot does not send messages or change Jira on its own. You review every draft first.
               </p>
             </div>
           </div>

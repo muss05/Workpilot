@@ -118,7 +118,7 @@ export default function DashboardOverviewPage() {
             </span>
           </div>
           <p className="text-sm text-slate-400 mt-1">
-            WorkPilot connected 5 work sources and prepared your operational intelligence.
+            WorkPilot prepared today&apos;s brief from 5 work sources.
           </p>
         </div>
 

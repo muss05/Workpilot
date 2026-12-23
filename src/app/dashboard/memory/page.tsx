@@ -85,17 +85,17 @@ export default function MemoryPage() {
               <Database className="w-5 h-5" />
             </span>
             <h1 className="text-2xl font-bold text-white tracking-tight">
-              Agent Persistent Memory
+              Agent Memory
             </h1>
           </div>
           <p className="text-sm text-slate-400 mt-1">
-            WorkPilot maintains contextual memory of past commitments, user dismissals, approved actions, and release audits.
+            Past commitments, dismissals, approved actions and release checks. Kept while the server is running, then reset.
           </p>
         </div>
 
         <div className="flex items-center gap-2 text-xs font-mono text-slate-400 bg-slate-900 border border-white/[0.08] px-3.5 py-2 rounded-xl">
           <Brain className="w-4 h-4 text-purple-400" />
-          <span>{memoryItems.length} Memory Records Indexed</span>
+          <span>{memoryItems.length} Memory Records</span>
         </div>
       </div>
 

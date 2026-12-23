@@ -55,7 +55,7 @@ export class WorkPilotAgent {
         "3. Correlate coding activity to detect unlogged Jira work hours",
         "4. Scan daily calendar events for team syncs and deadlines",
         "5. Correlate recent transcripts for forgotten verbal commitments",
-        "6. Consult long-term memory for user preferences and dismissal patterns",
+        "6. Check stored memory for user preferences and dismissal patterns",
         "7. Synthesize daily brief and stage recommended actions for human approval",
       ];
       toolsToExecute = [

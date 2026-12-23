@@ -654,7 +654,7 @@ export default function JiraTimeLogsPage() {
             </span>
           </div>
           <p className="text-xs text-slate-400 mt-1">
-            Real-time Jira Cloud sync (`your-company.atlassian.net`) & GitHub PR tracking. Direct links to Jira tickets & PRs.
+            Jira worklogs and GitHub pull requests in one timesheet. Shows sample data until you connect your accounts.
           </p>
         </div>
 

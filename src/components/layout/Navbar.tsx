@@ -152,7 +152,7 @@ export function Navbar() {
             </div>
             <div className="hidden md:block text-left text-xs">
               <p className="font-medium text-slate-200 leading-none">Muskan Gupta</p>
-              <p className="text-[10px] text-slate-400 mt-0.5">Lead Engineer</p>
+              <p className="text-[10px] text-slate-400 mt-0.5">Web Developer</p>
             </div>
           </div>
         </div>

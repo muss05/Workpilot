@@ -79,7 +79,7 @@ export default function ActivityTimelinePage() {
             </h1>
           </div>
           <p className="text-sm text-slate-400 mt-1">
-            Real-time chronological execution trace of WorkPilot autonomous tool calls, reasoning steps, and human approvals.
+            A timeline of tool runs, summaries and your approvals.
           </p>
         </div>
 
