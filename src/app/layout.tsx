@@ -13,17 +13,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "WorkPilot — Autonomous AI Work Operations Agent",
+  title: "WorkPilot: AI Work Assistant for Developers",
   description:
-    "Single AI work-operations agent that helps developers understand their daily work routine, automate Jira time logging, and evaluate release readiness with human-in-the-loop approvals.",
+    "AI work assistant that prepares a developer's morning brief, drafts Jira time logs and shows release readiness, with a person reviewing every action.",
   keywords: [
-    "AI Agent",
+    "AI Assistant",
     "Work Operations",
     "Developer Tools",
     "Release Readiness",
     "GitHub",
     "Jira",
-    "Autonomous Agent",
+    "Human Review",
   ],
   authors: [{ name: "Muskan Gupta" }],
 };

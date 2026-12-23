@@ -64,7 +64,7 @@ export default function LandingPage() {
         {/* Pill Badge */}
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-semibold tracking-wide">
           <Sparkles className="w-3.5 h-3.5 text-blue-400" />
-          <span>Single Autonomous Work Operations Agent</span>
+          <span>AI Work Assistant for Developers</span>
         </div>
 
         {/* Main Headline */}
@@ -77,7 +77,7 @@ export default function LandingPage() {
         </h1>
 
         <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-          WorkPilot connects GitHub, Jira, Time Logs, and team calendars into ONE reasoning agent. It spots invisible blockers, traces unfulfilled verbal commitments, and investigates release gates — always with strict human approval.
+          WorkPilot brings your GitHub, Jira and calendar information into one place. It prepares a morning brief, drafts Jira time logs from pull requests, and shows a release readiness check. You review everything first.
         </p>
 
         {/* Primary CTAs */}
@@ -91,19 +91,19 @@ export default function LandingPage() {
           </Link>
 
           <a
-            href="https://github.com"
+            href="https://github.com/muss05/Workpilot"
             target="_blank"
             rel="noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-white/[0.1] text-slate-200 hover:text-white text-sm font-semibold transition-all"
           >
             <Github className="w-4 h-4" />
-            <span>View Architecture on GitHub</span>
+            <span>View Code on GitHub</span>
           </a>
         </div>
 
         {/* Zero-login assurance */}
         <p className="text-xs text-slate-500 font-mono">
-          ✓ No account creation required · Zero external API keys needed · Pre-seeded Demo Workspace
+          ✓ No sign-in · No API keys needed · Runs on sample data
         </p>
       </section>
 
@@ -112,22 +112,22 @@ export default function LandingPage() {
         <div className="rounded-3xl bg-slate-900/60 border border-white/[0.08] p-8 sm:p-12 space-y-8 relative overflow-hidden">
           <div className="text-center space-y-2">
             <h2 className="text-xs font-mono uppercase font-bold text-blue-400 tracking-widest">
-              Autonomous Agent Loop
+              How It Works
             </h2>
             <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-              From Multi-Stream Signals to Verified Action
+              From Scattered Updates to Reviewed Work
             </h3>
           </div>
 
           {/* Stepper Flow */}
           <div className="grid grid-cols-2 md:grid-cols-6 gap-3 pt-4">
             {[
-              { step: "01", name: "Observe", desc: "Poll GitHub, Jira, Time Logs, Calendar, Slack" },
-              { step: "02", name: "Analyze", desc: "Correlate tickets, PR review bottlenecks" },
-              { step: "03", name: "Remember", desc: "Persistent store of past promises & habits" },
-              { step: "04", name: "Decide", desc: "Select tools and synthesize operations brief" },
-              { step: "05", name: "Human Sign-off", desc: "Stage consequential actions for approval" },
-              { step: "06", name: "Act & Verify", desc: "Dispatch approved message or ticket" },
+              { step: "01", name: "Goal", desc: "Morning brief, time logs or release check" },
+              { step: "02", name: "Fixed Plan", desc: "Each goal has a set list of steps" },
+              { step: "03", name: "Run Tools", desc: "Tools run in order and results are recorded" },
+              { step: "04", name: "Summarise", desc: "OpenAI, Claude or preset text" },
+              { step: "05", name: "Your Review", desc: "Edit, approve or reject each draft" },
+              { step: "06", name: "Record", desc: "Decisions go on the activity timeline" },
             ].map((s) => (
               <div
                 key={s.step}
@@ -145,7 +145,7 @@ export default function LandingPage() {
           {/* Architecture ASCII block */}
           <div className="p-4 rounded-xl bg-slate-950 border border-white/[0.04] text-xs font-mono text-slate-300 overflow-x-auto">
             <pre className="text-blue-300">
-{`Goal → Plan → Select Tools (9 Tools) → Execute Tool → Observe → Reason → Re-plan → Verify → Recommendation → Human Approval → Action`}
+{`Goal → Fixed Plan → Run Tools (from 9) → Record Results → AI Summary → Suggestions → Human Review`}
             </pre>
           </div>
         </div>
@@ -158,10 +158,10 @@ export default function LandingPage() {
             Core Capabilities
           </h2>
           <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-            One Central AI Agent. Three Essential Work Powers.
+            One Assistant. Three Everyday Jobs.
           </h3>
           <p className="text-sm text-slate-400">
-            WorkPilot is not a chatbot demo. It is an autonomous operator that runs in the background of your sprint.
+            Fixed, predictable workflows, with AI used to turn the results into readable text.
           </p>
         </div>
 
@@ -174,7 +174,7 @@ export default function LandingPage() {
               </div>
               <h4 className="text-lg font-bold text-white">Morning Work Brief</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Aggregates verified accomplishments, active sprint tickets (e.g. DEMO-102), and review bottlenecks with clickable evidence drawers.
+                Shows yesterday&apos;s work, active sprint tickets (e.g. DEMO-102) and pending reviews, with the evidence one click away.
               </p>
             </div>
             <div className="p-3 rounded-xl bg-slate-950/80 border border-white/[0.04] text-xs font-mono text-slate-400 space-y-1">
@@ -190,15 +190,15 @@ export default function LandingPage() {
               <div className="p-3 rounded-2xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 w-fit">
                 <Clock className="w-6 h-6" />
               </div>
-              <h4 className="text-lg font-bold text-white">Jira Time Log Automation</h4>
+              <h4 className="text-lg font-bold text-white">Jira Time Log Drafts</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Auto-correlates coding sessions from GitHub PRs. Tracks daily hours across Mon-Fri and syncs verified worklogs directly into Jira Cloud issues with 1 click.
+                Drafts worklogs from your GitHub pull requests and shows your hours from Monday to Friday. Check a draft, then log it to Jira with one click.
               </p>
             </div>
             <div className="p-3 rounded-xl bg-slate-950/80 border border-white/[0.04] text-xs font-mono text-slate-400 space-y-1">
-              <div className="text-emerald-400 font-bold">Week 40: 18.5h / 40.0h Logged</div>
+              <div className="text-emerald-400 font-bold">Week 40: 32.5h / 40.0h Logged</div>
               <div className="text-slate-300">Drafts: PR #248 (1.5h) · PR #171 (2.0h)</div>
-              <div className="text-emerald-400">✓ 1-Click Sync to your-company.atlassian.net</div>
+              <div className="text-emerald-400">✓ Logs to Jira when connected</div>
             </div>
           </div>
 
@@ -208,9 +208,9 @@ export default function LandingPage() {
               <div className="p-3 rounded-2xl bg-purple-500/10 text-purple-400 border border-purple-500/20 w-fit">
                 <PackageCheck className="w-6 h-6" />
               </div>
-              <h4 className="text-lg font-bold text-white">AI Release Readiness Gate</h4>
+              <h4 className="text-lg font-bold text-white">Release Readiness Check</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Deterministic release evaluation without arbitrary scores. Cross-audits sprint tickets and merged PRs, flagging architectural blast-radius risks.
+                Shows tickets, merged pull requests, tests and shared-code risks for a release in one view. The demo uses a sample release.
               </p>
             </div>
             <div className="p-3 rounded-xl bg-slate-950/80 border border-white/[0.04] text-xs font-mono text-slate-400 space-y-1">
@@ -228,11 +228,11 @@ export default function LandingPage() {
           <div className="space-y-2 max-w-xl">
             <div className="flex items-center gap-2 text-emerald-400">
               <ShieldCheck className="w-5 h-5" />
-              <span className="text-xs font-bold uppercase tracking-wider">Human-In-The-Loop Enforced</span>
+              <span className="text-xs font-bold uppercase tracking-wider">You Stay in Control</span>
             </div>
-            <h3 className="text-xl font-bold text-white">The agent never acts without your permission</h3>
+            <h3 className="text-xl font-bold text-white">Nothing is sent or logged without you</h3>
             <p className="text-xs text-slate-300 leading-relaxed">
-              WorkPilot prepares message drafts, Jira tracking tickets, and release changelogs. You inspect the exact content and click approve before anything is dispatched.
+              WorkPilot prepares message drafts, tickets and release notes for you to edit, approve or reject. In this demo, approving records your decision; it does not send the message.
             </p>
           </div>
 
@@ -254,16 +254,16 @@ export default function LandingPage() {
           <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">Next.js (App Router)</span>
           <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">TypeScript (Strict Mode)</span>
           <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">Tailwind CSS</span>
-          <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">AI Agents & Tool Calling</span>
+          <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">OpenAI & Claude APIs</span>
           <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">Zod Schema Validation</span>
-          <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">Vercel Deployable Architecture</span>
+          <span className="px-3 py-1.5 rounded-lg bg-slate-900 border border-white/[0.08]">Vercel</span>
         </div>
       </section>
 
       {/* Footer */}
       <footer className="border-t border-white/[0.06] bg-slate-950/70 py-8 text-center text-xs text-slate-500">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© 2026 WorkPilot · Autonomous AI Work Operations Agent</p>
+          <p>© 2026 WorkPilot · AI Work Assistant for Developers</p>
           <div className="flex items-center gap-4">
             <Link href="/dashboard" className="text-slate-400 hover:text-white">
               Demo Workspace
